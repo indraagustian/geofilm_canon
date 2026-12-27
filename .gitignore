@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights, checkpoints, and large binary artifacts
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.npy
+*.npz
+
+# Large raw judge caches & downloaded datasets
+dual_judge_eval/*.json
+*.jsonl
+data/
+datasets/
+checkpoints/
+runs/
+outputs/
+
+# Secrets & local environment
+.env
+.env.*
+*.key
+*.pem
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.obsidian/

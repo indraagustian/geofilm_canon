@@ -1,0 +1,17 @@
+# Training & linear probe (tested on Google Colab A100-SXM4-80GB)
+transformers==4.49.0
+peft
+torch>=2.1
+torchao>=0.16.0
+numpy
+pandas
+scikit-learn
+scipy
+rouge-score
+sacrebleu
+nltk
+matplotlib
+pillow
+
+# Note: Dual-LLM judge evaluation (02_GeoFiLM_Dual_LLM_Judge_Evaluation.ipynb)
+# was executed with transformers==4.51.3 (bitsandbytes/accelerate optional).
