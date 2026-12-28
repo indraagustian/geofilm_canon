@@ -27,6 +27,7 @@ datasets/
 checkpoints/
 runs/
 outputs/
+figures/
 
 # Secrets & local environment
 .env
